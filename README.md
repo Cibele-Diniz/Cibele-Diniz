@@ -14,11 +14,9 @@ My name is Cibele Diniz, I’m 20 years old and I’m from Paraíba, Brazil. I c
 ---
 
 🇺🇸  
-I am interested in Cloud Computing, AWS, and developer communities.  
 I enjoy teaching technology, creating educational content, and helping other students learn programming tools.
 
-🇧🇷  
-Tenho interesse em Computação em Nuvem, AWS e comunidades de desenvolvedores.  
+🇧🇷   
 Gosto de ensinar tecnologia, criar conteúdo educacional e ajudar outros estudantes a aprender ferramentas de programação.
 
 
